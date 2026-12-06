@@ -1,7 +1,12 @@
 {
   "compilerOptions": {
     "paths": {
-      "@/*": ["./src/*"]
+      "@/*": ["./src/*"],
+      "@providers/*": ["./src/providers/*"],
+      "@components/*": ["./src/components/*"],
+      "@modules/*": ["./src/components/modules/*"],
+      "@styles/*": ["./src/components/styles/*"],
+      "@ui/*": ["./src/components/ui/*"]
     }
   }
 }
