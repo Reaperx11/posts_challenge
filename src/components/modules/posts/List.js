@@ -69,7 +69,7 @@ export default function List() {
 
 	let dataPosts = useSelector(filteredPosts);
 
-	const handleCreatePost = async (post) => {
+	const handleCreatePost = async (post ) => {
 		try {
 			await createPost(post);
 			showAlert("Publicación creada", "success");
@@ -146,7 +146,7 @@ export default function List() {
 									</TableCell>
 									{postsHeaders.map((header) => (
 										<TableCell
-											key={`${header.id}-${post._id}`}
+											key={`${header.id}-${post.id}`}
 											align={header.align}
 											sx={bodyCellStyles}>
 											{post[header.id]}
@@ -162,7 +162,7 @@ export default function List() {
 				</TableContainer>
 			</Box>
 			<Box className="list-new-post-container">
-				<NewPost action={handleCreatePost} />
+				<NewPost action={handleCreatePost} alertMessage={showAlert}/>
 			</Box>
 		</Box>
 	);

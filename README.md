@@ -35,7 +35,7 @@ Clonar el repositorio e ingresar a la carpeta del frontend:
 
 ```bash
 git clone <repository-url>
-cd frontend
+cd posts_challenge
 ```
 
 Instalar dependencias:

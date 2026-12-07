@@ -34,8 +34,8 @@ const textFieldStyles = {
 	},
 };
 
-export default function NewPost({ action }) {
-	const submit = (event) => {
+export default function NewPost({ action , alertMessage }) {
+	const submit = async (event) => {
 		event.preventDefault();
 		const form = event.currentTarget;
 
@@ -45,12 +45,12 @@ export default function NewPost({ action }) {
 		const description = formData.get("description").trim();
 
 		if (!title || !description) {
-			console.error("Nombre y descripción son obligatorios");
+			alertMessage("Nombre y descripción son obligatorios", "warning");
 			return;
 		}
 
 		try {
-			action({
+			await action({
 				title,
 				description,
 			});
